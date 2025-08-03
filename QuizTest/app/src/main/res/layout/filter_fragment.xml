@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/blue"
+    android:paddingHorizontal="16dp">
+
+    <ImageView
+        android:id="@+id/logo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:src="@drawable/logo"
+        android:layout_marginTop="42dp"
+        android:layout_marginHorizontal="90dp"
+        />
+    <LinearLayout
+        android:id="@+id/linear_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/logo"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:orientation="vertical"
+        android:background="@drawable/container_shape"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginTop="42dp"
+        >
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toBottomOf="@id/linear_layout"
+            app:layout_constraintEnd_toEndOf="@id/linear_layout"
+            app:layout_constraintStart_toStartOf="@id/linear_layout"
+            android:fontFamily="@font/inter_bold"
+            android:textSize="28sp"
+            android:paddingHorizontal="24dp"
+            android:layout_marginTop="24dp"
+            android:text="Почти готовы!"
+            android:gravity="center"
+            />
+        <TextView
+            android:id="@+id/info"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toBottomOf="@id/linear_layout"
+            app:layout_constraintEnd_toEndOf="@id/linear_layout"
+            app:layout_constraintStart_toStartOf="@id/linear_layout"
+            android:fontFamily="@font/inter_regular"
+            android:textSize="16sp"
+            android:layout_marginTop="12dp"
+            android:paddingHorizontal="24dp"
+            android:text="Осталось выбрать категорию\nи сложность викторины."
+            android:gravity="center"
+            />
+        <Spinner
+            android:id="@+id/category"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="40dp"
+            android:layout_marginHorizontal="24dp"
+            android:prompt="@string/category"
+            android:background="@drawable/spinner_shape"
+            />
+        <Spinner
+            android:id="@+id/complexity"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginHorizontal="24dp"
+            android:prompt="@id/complexity"
+            android:background="@drawable/spinner_shape"
+            />
+
+        <android.widget.Button
+            android:id="@+id/b_next"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toBottomOf="@id/title"
+            app:layout_constraintEnd_toEndOf="@id/linear_layout"
+            app:layout_constraintStart_toStartOf="@id/linear_layout"
+            android:background="@drawable/button_enable"
+            android:layout_marginTop="40dp"
+            android:layout_marginHorizontal="30dp"
+            android:layout_marginBottom="24dp"
+            android:text="Далее"
+            android:textStyle="bold"
+            android:textAllCaps="true"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:enabled="false"
+            />
+    </LinearLayout>
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

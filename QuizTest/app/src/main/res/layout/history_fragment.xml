@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/blue"
+    android:paddingHorizontal="16dp">
+
+    <TextView
+        android:id="@+id/title_history"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="38dp"
+        android:layout_marginHorizontal="110dp"
+        android:gravity="center"
+        android:text="История"
+        android:textSize="32sp"
+        android:textColor="@color/white"
+        android:fontFamily="@font/inter_semi_bold"
+        />
+
+    <LinearLayout
+        android:id="@+id/linear_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/title_history"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:orientation="vertical"
+        android:background="@drawable/container_shape"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginTop="40dp"
+        android:visibility="visible"
+        >
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toBottomOf="@id/linear_layout"
+            app:layout_constraintEnd_toEndOf="@id/linear_layout"
+            app:layout_constraintStart_toStartOf="@id/linear_layout"
+            android:fontFamily="@font/inter_regular"
+            android:textSize="20sp"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginTop="24dp"
+            android:text="Вы еще не проходили\n ни одной викторины"
+            android:gravity="center"
+            />
+        <android.widget.Button
+            android:id="@+id/b_start"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toBottomOf="@id/title"
+            app:layout_constraintEnd_toEndOf="@id/linear_layout"
+            app:layout_constraintStart_toStartOf="@id/linear_layout"
+            android:background="@drawable/button_shape_16"
+            android:layout_marginTop="40dp"
+            android:layout_marginHorizontal="30dp"
+            android:layout_marginBottom="24dp"
+            android:text="@string/start"
+            android:textStyle="bold"
+            android:textAllCaps="true"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_history"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/linear_layout"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_marginTop="40dp"
+        android:layout_marginBottom="35dp"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        android:orientation="vertical"
+        tools:listitem="@layout/history_item"
+        />
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

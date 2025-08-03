@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">DailyQuiz</string>
+    <string name="history">История</string>
+    <string name="welcome">Добро пожаловать\nв DailyQuiz!</string>
+    <string name="start">начать викторину</string>
+    <string name="category">Категория</string>
+    <string name="complexity">Сложность</string>
+</resources>
